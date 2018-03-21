@@ -6,7 +6,7 @@
 
 - Láudrin Rei Garralaga
 
-#### **Orientador:** 
+#### **Orientador:Dr. Edécio Fernando Iepsen** 
 
 ### **E-mail para contato:**
 
@@ -14,7 +14,11 @@
 
 ### **Motivação/Justificativa**
 
+Decidiu-se criar este aplicativo com a intenção de facilitar a divulgação de festas e eventos, com uma interface intuitiva e fácil.
+
 ### **Objetivo geral**
+
+Desenvolver um aplicativo capaz de compartilhar festas e eventos de forma simples e prática.
 
 ### **Objetivos específicos**
 
