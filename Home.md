@@ -6,7 +6,7 @@
 
 - Láudrin Rei Garralaga
 
-#### **Orientador:Dr. Edécio Fernando Iepsen** 
+#### **Orientador: Dr. Edécio Fernando Iepsen** 
 
 ### **E-mail para contato:**
 
