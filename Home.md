@@ -34,30 +34,32 @@ A seguir são descritos os objetivos específicos do sistema:
 ### **Requisitos funcionais**
 A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do sistema:
 
-1-Cadastrar eventos 
+1-Locar um horário na quadra
 
-2-Alterar informações dos eventos
+2-Convidar amigos
 
-3-Excluir eventos
+3-Receber _feedback_ do convite
 
-4-Pesquisar por eventos  
+4-Cancelar um horário
 
-5-Enviar Convite 
+5-Listar horários reservados
 
-6-Emitir relatórios
+6-Pesquisar por horários reservados
 
-7- Listar eventos 
+7-Selecionar opções de locação(Ex: quadra + bola, quadra + colete, quadra + churrasqueira e etc...)
 
 ### **Requisitos não funcionais**
 A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema: 
 
 1-Validação de formulários
 
-2-O banco de dados deverá possuir flags em determinadas tabelas a fim de evitar perda de integridade dos dados
+2-Bloquear acesso em páginas especificas sem autenticação do usuário
 
-3-A senha do usuário deve ser criptografada.
+3-O banco de dados deverá possuir flags em determinadas tabelas a fim de evitar perda de integridade dos dados
 
-4-O aplicativo deverá um mecanismo de segurança contra ataques.
+4-A senha do administrador deve ser criptografada.
+
+5-O aplicativo deverá um mecanismo de segurança contra ataques.
 
  ### **Cronograma** 
 A seguir, o cronograma mostrando o progresso do desenvolvimento
@@ -65,13 +67,13 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento
 |              Atividades                    |   Março    |   Abril    |   Maio    |   Junho   |  Julho   |
 |:------------------------------------------:|:----------:|:----------:|:---------:|:---------:|:--------:|
 |Levantamento de Requisitos                  |**x**       |            |           |           |          |
-|Diagrama de Caso de Uso                     |**x**       |**x**       |**x**      |**x**      |          |
-|Diagrama E.R                                |**x**       |**x**       |**x**      |**x**      |          | 
-|Escolher Linguagens e Tecnologia do Projeto |**x**       |**x**       |**x**      |**x**      |          | 
-|Referencial Teórico                         |**x**       |**x**       |**x**      |           |          |
-|Referencias                                 |**x**       |**x**       |**x**      |           |          |
-|Layout do Sistema                           |**x**       |**x**       |**x**      |           |          |
-|Atualização da Wiki                         |**x**       |**x**       |**x**      |           |          |
+|Diagrama de Caso de Uso                     |**x**       |**x**       |           |           |          |
+|Diagrama E.R                                |**x**       |**x**       |           |           |          | 
+|Escolher Linguagens e Tecnologia do Projeto |**x**       |**x**       |           |           |          | 
+|Referencial Teórico                         |**x**       |**x**       |           |           |          |
+|Referencias                                 |**x**       |**x**       |           |           |          |
+|Layout do Sistema                           |**x**       |**x**       |           |           |          |
+|Atualização da Wiki                         |**x**       |**x**       |           |           |          |
 
 |Legendas        |   |
 |:--------------:|:-:|
