@@ -32,6 +32,7 @@ A seguir são descritos os objetivos específicos do sistema:
 * Desenvolver manual de utilização.
 * Realizar testes e correções.
 * Hospedar sistema.
+* Fazer o levantamento de requisitos.
 
 ### **Requisitos funcionais**
 A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do sistema:
@@ -74,6 +75,7 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento
 |Desenvolver Diagrama de Caso de Uso         |            |            |           |           |          | 
 |Desenvolver Manual de Utlização             |            |            |           |           |          |
 |Hospedar Sistema                            |            |            |           |           |          |
+|Fazer o Levantamento de Requisitos          |            |            |           |           |          |
 |Implementar Banco de Dados                  |            |            |           |           |          |
 |Realizar Teste e Correções                  |            |            |           |           |          |
 
