@@ -64,14 +64,14 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento
 
 |              Atividades                    |   Março    |   Abril    |   Maio    |   Junho   |  Julho   |
 |:------------------------------------------:|:----------:|:----------:|:---------:|:---------:|:--------:|
-|Levantamento de requisitos                  |**x**       |**x**       |**x**      |           |          |
-|Diagrama de caso de uso                     |**x**       |**x**       |**x**      |           |          |
-|Diagrama E.R                                |**x**       |**x**       |**x**      |           |          | 
+|Levantamento de Requisitos                  |**x**       |            |           |           |          |
+|Diagrama de Caso de Uso                     |**x**       |**x**       |**x**      |**x**      |          |
+|Diagrama E.R                                |**x**       |**x**       |**x**      |**x**      |          | 
+|Escolher Linguagens e Tecnologia do Projeto |**x**       |**x**       |**x**      |**x**      |          | 
+|Referencial Teórico                         |**x**       |**x**       |**x**      |           |          |
+|Referencias                                 |**x**       |**x**       |**x**      |           |          |
+|Layout do Sistema                           |**x**       |**x**       |**x**      |           |          |
 |Atualização da Wiki                         |**x**       |**x**       |**x**      |           |          |
-|Atualização do Readme                       |**x**       |**x**       |**x**      |           |          |
-
-
-
 
 |Legendas        |   |
 |:--------------:|:-:|
