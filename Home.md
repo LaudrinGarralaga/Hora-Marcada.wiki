@@ -63,7 +63,7 @@ A seguir, os requisitos não funcionais que foram definidos para o desenvolvimen
 A seguir, o cronograma mostrando o progresso do desenvolvimento
 
 |              Atividades                    |   Março    |   Abril    |   Maio    |   Junho   |  Julho   |
-|:------------------------------------------:|:----------:|:----------:|:---------:|:---------:|          |
+|:------------------------------------------:|:----------:|:----------:|:---------:|:---------:|:--------:|
 |Levantamento de requisitos                  |**x**       |**x**       |**x**      |           |          |
 |Diagrama de caso de uso                     |**x**       |**x**       |**x**      |           |          |
 |Diagrama E.R                                |**x**       |**x**       |**x**      |           |          | 
