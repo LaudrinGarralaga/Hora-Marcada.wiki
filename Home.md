@@ -1,6 +1,6 @@
 ![logo](https://poa.tchelinux.org/images/senac.png)
 
-# **App de Evento** 
+# **Aplicativo de locação de quadras esportivas** 
 
 ### **Desenvolvedor do Projeto:**
 
@@ -14,17 +14,19 @@
 
 ### **Motivação/Justificativa**
 
-Decidiu-se criar este aplicativo com a intenção de facilitar a divulgação de festas e eventos, com uma interface intuitiva e fácil.
+Decidiu-se criar este aplicativo com a intenção de facilitar a locação de quadras esportivas, com uma interface intuitiva e fácil.
 
 ### **Objetivo geral**
 
-Desenvolver um aplicativo capaz de compartilhar festas e eventos de forma simples e prática.
+Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva, permitindo que o locatário possa convidar seus amigos através do aplicativo.
 
 ### **Objetivos específicos**
 
 A seguir são descritos os objetivos específicos do sistema:
 
 * Aprofundar o conhecimento no desenvolvimento de aplicativos _android_
+* Aprofundar o conhecimento em PHP.
+* Aprofundar o conhecimento no _Framework_Laravel_
 * Desenvolver diagrama ER
 * Desenvolver diagrama de caso de usos
 * Desenvolver manual de utilização
@@ -60,21 +62,20 @@ A seguir, os requisitos não funcionais que foram definidos para o desenvolvimen
  ### **Cronograma** 
 A seguir, o cronograma mostrando o progresso do desenvolvimento
 
-|              Atividades                    |   Março    |   Abril    |   Maio    |   Junho   |
-|:------------------------------------------:|:----------:|:----------:|:---------:|:---------:|
-|Levantamento de requisitos                  |**>**       |**O**       |           |           |
-|Diagrama de caso de uso                     |**>**       |**O**       |           |           |
-|Diagrama E.R                                |**>**       |**O**       |           |           |
-|Atualização da Wiki                         |**>**       |**>**       |**>**      |           |
-|Atualização do Readme                       |**>**       |**>**       |**>**      |           |
-|Desenvolver área de usuário                 |**>**       |**>**       |**>**      |           |
-|Implementar relatórios                      |**>**       |**>**       |**>**      |           |
+|              Atividades                    |   Março    |   Abril    |   Maio    |   Junho   |  Julho   |
+|:------------------------------------------:|:----------:|:----------:|:---------:|:---------:|          |
+|Levantamento de requisitos                  |**x**       |**x**       |**x**      |           |          |
+|Diagrama de caso de uso                     |**x**       |**x**       |**x**      |           |          |
+|Diagrama E.R                                |**x**       |**x**       |**x**      |           |          | 
+|Atualização da Wiki                         |**x**       |**x**       |**x**      |           |          |
+|Atualização do Readme                       |**x**       |**x**       |**x**      |           |          |
+
 
 
 
 |Legendas        |   |
 |:--------------:|:-:|
-|  Em andamento  | **>** |
+|  Em andamento  | **x** |
 |  Concluido     | **O** |
 |  Atrasado      | **<** |
  
