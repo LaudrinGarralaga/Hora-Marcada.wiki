@@ -24,15 +24,18 @@ Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva,
 
 A seguir são descritos os objetivos específicos do sistema:
 
-* Desenvolver aplicativo.
-* Desenvolver área administrativa.
-* Implementar banco de dados.
-* Desenvolver diagrama ER.
+* Fazer o levantamento de requisitos.
 * Desenvolver diagrama de caso de uso.
-* Desenvolver manual de utilização.
+* Projetar e implementar banco de dados.
+* Desenvolver rotina de cadastro no sistema web.
+* Desenvolver rotina de cadastro no aplicativo.
+* Desenvolver Web Services do sistema.
+* Desenvolver área administrativa.
 * Realizar testes e correções.
 * Hospedar sistema.
-* Fazer o levantamento de requisitos.
+* Escrever o artigo.
+* Desenvolver relatório e gráficos gerenciais.
+
 
 ### **Requisitos funcionais**
 A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do sistema:
