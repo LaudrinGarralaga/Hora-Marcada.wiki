@@ -14,8 +14,7 @@
 
 ### **Motivação/Justificativa**
 
-Decidiu-se criar este aplicativo com a intenção de facilitar a locação de quadras esportivas, com uma interface intuitiva e fácil.
-
+Decidiu-se criar este aplicativo com a intenção de facilitar a locação de quadras esportivas.
 ### **Objetivo geral**
 
 Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva, permitindo que o locatário possa convidar seus amigos através do aplicativo.
@@ -24,7 +23,8 @@ Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva,
 
 A seguir são descritos os objetivos específicos do sistema:
 
-* Fazer o levantamento de requisitos.
+* Estudar as linguagens e tecnologias do sistema. 
+* Realizar o levantamento de requisitos.
 * Desenvolver diagrama de caso de uso.
 * Projetar e implementar banco de dados.
 * Desenvolver rotina de cadastro no sistema web.
@@ -70,17 +70,12 @@ A seguir, os requisitos não funcionais que foram definidos para o desenvolvimen
  ### **Cronograma** 
 A seguir, o cronograma mostrando o progresso do desenvolvimento
 
-|              Atividades                    |   Março    |   Abril    |   Maio    |   Junho   |  Julho   |
-|:------------------------------------------:|:----------:|:----------:|:---------:|:---------:|:--------:|
-|Desenvolver Aplicativo                      |            |            |           |           |          |
-|Desenvolver Área Administrativa             |            |            |           |           |          |
-|Desenvolver Diagrama ER                     |            |            |           |           |          | 
-|Desenvolver Diagrama de Caso de Uso         |            |            |           |           |          | 
-|Desenvolver Manual de Utlização             |            |            |           |           |          |
-|Hospedar Sistema                            |            |            |           |           |          |
-|Fazer o Levantamento de Requisitos          |            |            |           |           |          |
-|Implementar Banco de Dados                  |            |            |           |           |          |
-|Realizar Teste e Correções                  |            |            |           |           |          |
+|              Atividades                      |   Março    |   Abril    |   Maio    |   Junho   |  Julho   |
+|:--------------------------------------------:|:----------:|:----------:|:---------:|:---------:|:--------:|
+|Estudar as Linguagens e Tecnologias do Sistema|**x**       |**x**       |           |           |          |  
+|Realizar o Levantamento de Requisitos         |**x**       |**x**       |           |           |          |
+|Desenvolver Diagrama de Caso de Uso           |            |            |**x**      |           |          |
+|Projetar e Implementar Banco de Dados         |            |            |**x**      |**x**      |**x**     | 
 
 |Legendas        |   |
 |:--------------:|:-:|
