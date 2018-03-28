@@ -14,7 +14,7 @@
 
 ### **Motivação/Justificativa**
 
-Decidiu-se criar este aplicativo com a intenção de facilitar a locação de quadras esportivas.
+Ao se verificar a necessidade de modernização no atendimento e para oferecer uma outra forma de atender os usuário de uma quadra de esportes decidiu-se criar este aplicativo com a intenção de facilitar a locação da quadra esportiva.
 ### **Objetivo geral**
 
 Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva, permitindo que o locatário possa convidar seus amigos através do aplicativo.
