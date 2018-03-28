@@ -1,6 +1,6 @@
 ![logo](https://poa.tchelinux.org/images/senac.png)
 
-# **Aplicativo de locação de quadras esportivas** 
+# **Aplicativo para locação de uma quadra esportiva** 
 
 ### **Desenvolvedor do Projeto:**
 
@@ -14,7 +14,7 @@
 
 ### **Motivação/Justificativa**
 
-Ao se verificar a necessidade de modernização no atendimento e para oferecer uma outra forma de atender os usuário de uma quadra de esportes decidiu-se criar este aplicativo com a intenção de facilitar a locação da quadra esportiva.
+Ao se verificar a necessidade de modernização no atendimento e para oferecer uma outra forma de atender os usuários de uma quadra de esportes decidiu-se criar este aplicativo com a intenção de facilitar e modernizar a locação da quadra esportiva.
 ### **Objetivo geral**
 
 Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva, permitindo que o locatário possa convidar seus amigos através do aplicativo.
@@ -46,13 +46,13 @@ A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do
 
 * [RF 03] Receber _feedback_ do convite.
 
-* [RF 04] Cancelar um horário
+* [RF 04] Cancelar um horário.
 
-* [RF 05] Listar horários reservados
+* [RF 05] Listar horários reservados.
 
-* [RF 06] Pesquisar por horários reservados
+* [RF 06] Pesquisar por horários reservados.
 
-* [RF 07] Selecionar opções de locação(Ex: quadra + bola, quadra + colete, quadra + churrasqueira e etc...)
+* [RF 07] Selecionar opções de locação (Ex: quadra + bola, quadra + colete, quadra + churrasqueira e etc...).
 
 ### **Requisitos não funcionais**
 A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema: 
