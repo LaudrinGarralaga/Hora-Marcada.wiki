@@ -30,7 +30,6 @@ A seguir são descritos os objetivos específicos do sistema:
 * Desenvolver rotina de cadastro no sistema web.
 * Desenvolver rotina de cadastro no aplicativo.
 * Desenvolver Web Services do sistema.
-* Desenvolver área administrativa.
 * Realizar testes e correções.
 * Hospedar sistema.
 * Escrever o artigo.
