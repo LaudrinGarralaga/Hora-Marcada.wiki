@@ -41,17 +41,19 @@ A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do
 
 * [RF 01] Locar um horário na quadra.
 
-* [RF 02] Convidar amigos.
+* [RF 02] Alterar um horário.
 
-* [RF 03] Receber _feedback_ do convite.
+* [RF 03] Cancelar um horário.
 
-* [RF 04] Cancelar um horário.
+* [RF 04] Convidar amigos.
 
-* [RF 05] Listar horários reservados.
+* [RF 05] Receber _feedback_ do convite.
 
-* [RF 06] Pesquisar por horários reservados.
+* [RF 06] Listar horários reservados.
 
-* [RF 07] Selecionar opções de locação (Ex: quadra + bola, quadra + colete, quadra + churrasqueira e etc...).
+* [RF 07] Pesquisar por horários reservados.
+
+* [RF 08] Selecionar opções de locação (Ex: quadra + bola, quadra + colete, quadra + churrasqueira e etc...).
 
 ### **Requisitos não funcionais**
 A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema: 
@@ -64,7 +66,7 @@ A seguir, os requisitos não funcionais que foram definidos para o desenvolvimen
 
 * [RNF 04] A senha do administrador deve ser criptografada.
 
-* [RNF 05] O aplicativo deverá um mecanismo de segurança contra ataques.
+* [RNF 05] O aplicativo deverá ter um mecanismo de segurança contra ataques.
 
  ### **Cronograma** 
 A seguir, o cronograma mostrando o progresso do desenvolvimento
