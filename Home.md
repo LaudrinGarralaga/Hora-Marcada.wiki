@@ -14,7 +14,7 @@
 
 ### **Motivação/Justificativa**
 
-Ao verificar a necessidade de modernização no atendimento de uma quadra esportiva, visto que a mesma ainda utiliza uma agenda para a organização de suas reservas, e visando oferecer um outro método para que seus usuários possam realizar a locação de um horário, decidiu-se desenvolver este aplicativo.
+Ao verificar a necessidade de modernização no atendimento de uma quadra esportiva, visto que a mesma ainda utiliza uma agenda para a organização de suas reservas, e visando oferecer um outro método para que seus usuários possam realizar o agendamento de um horário, decidiu-se desenvolver este aplicativo.
 
 ### **Objetivo geral**
 
