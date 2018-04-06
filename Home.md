@@ -14,7 +14,8 @@
 
 ### **Motivação/Justificativa**
 
-Ao se verificar a necessidade de modernização no atendimento de um ginásio esportivo e para oferecer uma outra forma de atendimento aos seus usuários, decidiu-se criar este aplicativo com a intenção de facilitar e modernizar a locação da quadra esportiva.
+Ao verificar a necessidade de modernização no atendimento de um ginásio de esportes, visto que o mesmo ainda utiliza uma agenda para a organização de suas reservas, e para oferecer um outro meio para seus usuários poderem locar um horário, decidiu-se criar este aplicativo com a intenção de facilitar e atualizar a locação da quadra esportiva.
+
 ### **Objetivo geral**
 
 Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva, permitindo que o locatário possa convidar seus amigos através do aplicativo.
