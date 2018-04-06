@@ -18,7 +18,7 @@ Ao verificar a necessidade de modernização no atendimento de uma quadra esport
 
 ### **Objetivo geral**
 
-Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva, permitindo que o locatário possa convidar seus amigos através do aplicativo.
+Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva, permitindo que o locatário possa convidar seus amigos através do mesmo.
 
 ### **Objetivos específicos**
 
