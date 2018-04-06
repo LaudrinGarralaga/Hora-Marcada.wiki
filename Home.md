@@ -22,7 +22,7 @@ Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva,
 
 ### **Objetivos específicos**
 
-A seguir são descritos os objetivos específicos do sistema:
+A seguir são descritos os objetivos específicos do projeto:
 
 * Estudar as linguagens e tecnologias do sistema. 
 * Realizar o levantamento de requisitos.
@@ -38,7 +38,7 @@ A seguir são descritos os objetivos específicos do sistema:
 
 
 ### **Requisitos funcionais**
-A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do sistema:
+A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do sistema.
 
 * [RF 01] Locar um horário na quadra.
 
@@ -57,7 +57,7 @@ A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do
 * [RF 08] Selecionar opções de locação (Ex: quadra + bola, quadra + colete, quadra + churrasqueira e etc...).
 
 ### **Requisitos não funcionais**
-A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema: 
+A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema. 
 
 * [RNF 01] Validação de formulários.
 
@@ -70,7 +70,7 @@ A seguir, os requisitos não funcionais que foram definidos para o desenvolvimen
 * [RNF 05] O aplicativo deverá ter um mecanismo de segurança contra ataques.
 
  ### **Cronograma** 
-A seguir, o cronograma mostrando o progresso do desenvolvimento
+A seguir, o cronograma mostrando o progresso do desenvolvimento.
 
 |              Atividades                      |   Março    |   Abril    |   Maio    |   Junho   |  Julho   |
 |:--------------------------------------------:|:----------:|:----------:|:---------:|:---------:|:--------:|
