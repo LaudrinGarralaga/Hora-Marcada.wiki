@@ -14,11 +14,11 @@
 
 ### **Motivação/Justificativa**
 
-Ao verificar a necessidade de modernização no atendimento de uma quadra esportiva, visto que a mesma ainda utiliza uma agenda para a organização de suas reservas, e visando oferecer um outro método para que seus usuários possam realizar a locação de um horário, decidiu-se criar este aplicativo/Sistema Web.
+Ao verificar a necessidade de modernização no atendimento de uma quadra esportiva, visto que a mesma ainda utiliza uma agenda para a organização de suas reservas, e visando oferecer um outro método para que seus usuários possam realizar a locação de um horário, decidiu-se desenvolver este aplicativo.
 
 ### **Objetivo geral**
 
-Desenvolver um aplicativo/Sistema Web capaz de realizar a locação de uma quadra esportiva, permitindo que o locatário possa convidar seus amigos através do aplicativo.
+Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva, permitindo que o locatário possa convidar seus amigos através do aplicativo.
 
 ### **Objetivos específicos**
 
@@ -77,7 +77,8 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento
 |Estudar as Linguagens e Tecnologias do Sistema|**x**       |**x**       |           |           |          |  
 |Realizar o Levantamento de Requisitos         |**x**       |**x**       |           |           |          |
 |Desenvolver Diagrama de Caso de Uso           |            |            |**x**      |           |          |
-|Projetar e Implementar Banco de Dados         |            |            |**x**      |**x**      |**x**     | 
+|Projetar e Implementar Banco de Dados         |            |            |**x**      |**x**      |          | 
+|Desenvolver Rotina de Cadastro no Sistema Web |            |            |           |**x**      |**x**     |
 
 |Legendas        |   |
 |:--------------:|:-:|
