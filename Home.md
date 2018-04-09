@@ -30,12 +30,11 @@ A seguir são descritos os objetivos específicos do projeto:
 * Projetar e implementar banco de dados.
 * Desenvolver rotina de cadastro no sistema web.
 * Desenvolver rotina de cadastro no aplicativo.
+* Desenvolver relatório e gráficos gerenciais.
 * Desenvolver Web Services do sistema.
 * Realizar testes e correções.
 * Hospedar sistema.
 * Escrever o artigo.
-* Desenvolver relatório e gráficos gerenciais.
-
 
 ### **Requisitos funcionais**
 A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do sistema.
@@ -72,13 +71,20 @@ A seguir, os requisitos não funcionais que foram definidos para o desenvolvimen
  ### **Cronograma** 
 A seguir, o cronograma mostrando o progresso do desenvolvimento.
 
-|              Atividades                      |   Março    |   Abril    |   Maio    |   Junho   |  Julho   |
-|:--------------------------------------------:|:----------:|:----------:|:---------:|:---------:|:--------:|
-|Estudar as Linguagens e Tecnologias do Sistema|**x**       |**x**       |           |           |          |  
-|Realizar o Levantamento de Requisitos         |**x**       |**x**       |           |           |          |
-|Desenvolver Diagrama de Caso de Uso           |            |            |**xx**     |           |          |
-|Projetar e Implementar Banco de Dados         |            |            |**xx**     |**xx**     |          | 
-|Desenvolver Rotina de Cadastro no Sistema Web |            |            |           |**xx**     |**xx**    |
+|              Atividades                      | mar. | abr. | mai. | jun. | jul. | ago. | set. | out. | nov. | dez. |
+|:--------------------------------------------:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
+|Estudar as Linguagens e Tecnologias do Sistema|**x** |**x** |      |      |      |      |      |      |      |      |
+|Realizar o Levantamento de Requisitos         |**x** |**x** |      |      |      |      |      |      |      |      |
+|Desenvolver Diagrama de Caso de Uso           |      |      |**xx**|      |      |      |      |      |      |      |
+|Projetar e Implementar Banco de Dados         |      |      |**xx**|**xx**|      |      |      |      |      |      |
+|Desenvolver Rotina de Cadastro no Sistema Web |      |      |      |**xx**|**xx**|      |      |      |      |      |
+|Desenvolver Rotina de Cadastro no Aplicativo  |      |      |      |      |      |**xx**|**xx**|      |      |      |
+|Desenvolver Relatório e Gráficos Gerenciais   |      |      |      |      |      |      |      |**xx**|**xx**|      |
+|Desenvolver Web Services do Sistema           |      |      |      |      |      |      |**xx**|**xx**|      |      |
+|Realizar Testes e Correções                   |      |      |      |      |      |      |      |      |**xx**|**xx**|
+|Hospedar Sistema                              |      |      |      |      |      |      |      |      |      |**xx**|
+|Escrever o Artigo                             |      |      |      |      |      |**xx**|**xx**|**xx**|**xx**|**xx**|
+
 
 |Legendas                  |       |
 |:------------------------:|:-----:|
