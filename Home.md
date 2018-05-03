@@ -61,7 +61,6 @@ A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do
 
 * [RF 11] Locar um horário permanente na quadra.
 
-* [RF 12] Deverá ter sistema de pontos para o cliente.
 
 ### **Requisitos não funcionais**
 A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema. 
@@ -75,6 +74,8 @@ A seguir, os requisitos não funcionais que foram definidos para o desenvolvimen
 * [RNF 04] A senha do administrador deve ser criptografada.
 
 * [RNF 05] O aplicativo deverá ter um mecanismo de segurança contra ataques.
+
+* [RNF 06] Deverá ter sistema de pontos para o cliente.
 
  ### **Cronograma** 
 A seguir, o cronograma mostrando o progresso do desenvolvimento.
