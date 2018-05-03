@@ -59,6 +59,10 @@ A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do
 
 * [RF 10] Cadastrar horários.
 
+* [RF 11] Locar um horário permanente na quadra.
+
+* [RF 12] Deverá ter sistema de pontos para o cliente.
+
 ### **Requisitos não funcionais**
 A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema. 
 
@@ -77,8 +81,8 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento.
 
 |              Atividades                      | mar. | abr. | mai. | jun. | jul. | ago. | set. | out. | nov. | dez. |
 |:--------------------------------------------:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|Estudar as Linguagens e Tecnologias do Sistema|**x** |**x** |      |      |      |      |      |      |      |      |
-|Realizar o Levantamento de Requisitos         |**x** |**x** |      |      |      |      |      |      |      |      |
+|Estudar as Linguagens e Tecnologias do Sistema|**O** |**O** |      |      |      |      |      |      |      |      |
+|Realizar o Levantamento de Requisitos         |**O** |**O** |      |      |      |      |      |      |      |      |
 |Desenvolver Diagrama de Caso de Uso           |      |      |**xx**|      |      |      |      |      |      |      |
 |Projetar e Implementar Banco de Dados         |      |      |**xx**|**xx**|      |      |      |      |      |      |
 |Desenvolver Rotina de Cadastro no Sistema Web |      |      |      |**xx**|**xx**|      |      |      |      |      |
