@@ -55,6 +55,10 @@ A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do
 
 * [RF 08] Selecionar opções de locação (Ex: quadra + bola, quadra + colete, quadra + churrasqueira e etc...).
 
+* [RF 09] Cadastrar opcionais.
+
+* [RF 10] Cadastrar horários.
+
 ### **Requisitos não funcionais**
 A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema. 
 
