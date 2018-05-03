@@ -78,6 +78,25 @@ A seguir, os requisitos não funcionais que foram definidos para o desenvolvimen
 
 * [RNF 05] O aplicativo deverá ter um mecanismo de segurança contra ataques.
 
+### **Diagrama de caso de uso** 
+A seguir, o diagrama representando as atividade de cada tipo de usuário dentro do sistema 
+
+<p align="center">
+Figura 1 - Diagrama de Casos de Uso
+</p> 
+
+![diagrama de caso de uso](https://github.com/luizpicoli/App_SeuEvento/blob/master/UseCase%20Diagram0.png)
+
+### **Diagrama ER** 
+A seguir, o diagrama representando a estrutura do banco de dados do sistema
+
+<p align="center">
+Figura 2 - Diagrama entidade-relacionamento
+</p>  
+
+![Diagrama ER](https://github.com/luizpicoli/App_SeuEvento/blob/master/Banco%20App_SeuEvento.png)
+
+
  ### **Cronograma** 
 A seguir, o cronograma mostrando o progresso do desenvolvimento.
 
