@@ -84,8 +84,8 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento.
 |:--------------------------------------------:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 |Estudar as Linguagens e Tecnologias do Sistema|**O** |**O** |      |      |      |      |      |      |      |      |
 |Realizar o Levantamento de Requisitos         |**O** |**O** |      |      |      |      |      |      |      |      |
-|Desenvolver Diagrama de Caso de Uso           |      |      |**xx**|      |      |      |      |      |      |      |
-|Projetar e Implementar Banco de Dados         |      |      |**xx**|**xx**|      |      |      |      |      |      |
+|Desenvolver Diagrama de Caso de Uso           |      |      |**O** |      |      |      |      |      |      |      |
+|Projetar e Implementar Banco de Dados         |      |      |**x** |**x** |      |      |      |      |      |      |
 |Desenvolver Rotina de Cadastro no Sistema Web |      |      |      |**xx**|**xx**|      |      |      |      |      |
 |Desenvolver Rotina de Cadastro no Aplicativo  |      |      |      |      |      |**xx**|**xx**|      |      |      |
 |Desenvolver Relatório e Gráficos Gerenciais   |      |      |      |      |      |      |      |**xx**|**xx**|      |
