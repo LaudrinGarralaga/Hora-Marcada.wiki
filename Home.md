@@ -85,7 +85,7 @@ A seguir, o diagrama representando as atividade de cada tipo de usuário dentro 
 Figura 1 - Diagrama de Casos de Uso
 </p> 
 
-![diagrama de caso de uso](https://github.com/luizpicoli/App_SeuEvento/blob/master/UseCase%20Diagram0.png)
+![diagrama de caso de uso](https://github.com/LaudrinGarralaga/Aplicativo-de-locao-de-quadras-esportivas/blob/master/Banco%20ProjetoTCC.png)
 
 ### **Diagrama ER** 
 A seguir, o diagrama representando a estrutura do banco de dados do sistema
