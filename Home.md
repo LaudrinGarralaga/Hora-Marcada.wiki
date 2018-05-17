@@ -1,6 +1,6 @@
 ![logo](https://poa.tchelinux.org/images/senac.png)
 
-# **Aplicativo para locação de uma quadra esportiva** 
+# **Hora Marcada - Aplicativo e sistema web para locação de uma quadra esportiva** 
 
 ### **Desenvolvedor do Projeto:**
 
