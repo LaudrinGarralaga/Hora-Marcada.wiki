@@ -94,7 +94,7 @@ A seguir, o diagrama representando a estrutura do banco de dados do sistema
 Figura 2 - Diagrama entidade-relacionamento
 </p>  
 
-![Diagrama ER](https://github.com/LaudrinGarralaga/Aplicativo-de-locao-de-quadras-esportivas/blob/master/Diagrama%20ER.png)
+![Diagrama ER](https://github.com/LaudrinGarralaga/Aplicativo-de-locao-de-quadras-esportivas/blob/master/Diagrama%20ER1.png)
 
  ### **Cronograma** 
 A seguir, o cronograma mostrando o progresso do desenvolvimento.
