@@ -85,7 +85,7 @@ A seguir, o diagrama representando as atividade de cada tipo de usuário dentro 
 Figura 1 - Diagrama de Casos de Uso
 </p> 
 
-![diagrama de caso de uso](https://github.com/LaudrinGarralaga/Aplicativo-de-locao-de-quadras-esportivas/blob/master/Banco%20ProjetoTCC.png)
+![diagrama de caso de uso](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/Banco%20ProjetoTCC.png)
 
 ### **Diagrama ER** 
 A seguir, o diagrama representando a estrutura do banco de dados do sistema
@@ -94,7 +94,7 @@ A seguir, o diagrama representando a estrutura do banco de dados do sistema
 Figura 2 - Diagrama entidade-relacionamento
 </p>  
 
-![Diagrama ER](https://github.com/LaudrinGarralaga/Aplicativo-de-locao-de-quadras-esportivas/blob/master/Diagrama%20ER1.png)
+![Diagrama ER](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/Diagrama%20ER1.png)
 
  ### **Cronograma** 
 A seguir, o cronograma mostrando o progresso do desenvolvimento.
