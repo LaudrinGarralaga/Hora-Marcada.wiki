@@ -16,6 +16,15 @@
 
 Ao verificar a necessidade de modernização no atendimento de uma quadra esportiva, visto que a mesma ainda utiliza uma agenda para a organização de suas reservas, e visando oferecer um outro método para que seus usuários possam realizar o agendamento de um horário, decidiu-se desenvolver este aplicativo.
 
+### **Referencial teórico**
+
+Nesta seção serão apresentadas as pesquisas realizadas e utilizadas como referências para o desenvolvimento do projeto.
+
+* Mercado
+* Sistemas de informação
+* Android
+* Sistemas similares
+
 ### **Objetivo geral**
 
 Desenvolver um aplicativo capaz de realizar a locação de uma quadra esportiva, permitindo que o locatário possa convidar seus amigos através do mesmo.
@@ -104,8 +113,8 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento.
 |Estudar as Linguagens e Tecnologias do Sistema|**O** |**O** |      |      |      |      |      |      |      |      |
 |Realizar o Levantamento de Requisitos         |**O** |**O** |      |      |      |      |      |      |      |      |
 |Desenvolver Diagrama de Caso de Uso           |      |      |**O** |      |      |      |      |      |      |      |
-|Projetar e Implementar Banco de Dados         |      |      |**x** |**xx**|      |      |      |      |      |      |
-|Desenvolver Rotina de Cadastro no Sistema Web |      |      |      |**xx**|**xx**|      |      |      |      |      |
+|Projetar e Implementar Banco de Dados         |      |      |**O** |**O** |      |      |      |      |      |      |
+|Desenvolver Rotina de Cadastro no Sistema Web |      |      |      |**O** |**x**|      |      |      |      |      |
 |Desenvolver Rotina de Cadastro no Aplicativo  |      |      |      |      |      |**xx**|**xx**|      |      |      |
 |Desenvolver Relatório e Gráficos Gerenciais   |      |      |      |      |      |      |      |**xx**|**xx**|      |
 |Desenvolver Web Services do Sistema           |      |      |      |      |      |      |**xx**|**xx**|      |      |
