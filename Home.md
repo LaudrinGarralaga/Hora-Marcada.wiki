@@ -31,7 +31,7 @@ Atualmente a plataforma Android é líder absoluta no mercado de dispositivos m�
 
 * Sistemas similares
 
-Foi feita uma pesquisa na loja de aplicativos da Google e na internet afim de encontrar aplicativos que tenham um propósito semelhante, não foram encontrados sistema com o mesmo funcionamento do aplicativo Hora Marcada, apenas software semelhantes como Peladeiros, Boleiros, Já Marquei, Bola na rede Agendamento, SAQES.
+Foi feita uma pesquisa na loja de aplicativos da Google e na internet afim de encontrar aplicativos que tenham um propósito semelhante, ao termino da pesquisa não foram encontrados sistemas com as mesmas funcionalidades do aplicativo Hora Marcada, apenas software semelhantes como Peladeiros, Boleiros, Já Marquei, Bola na rede Agendamento, SAQES.
 
 ** Peladeiros
 
@@ -43,7 +43,7 @@ O aplicativo Boleiros tem a funcionalidade de criar grupos para organizar as par
 
 ** Já Marquei
 
-O aplicativo é uma aplicação para reservas de horários  em quadras de futebol. Onde é possível encontrar quadras de futebol próximas, filtrando elas por nome, data ou hora, com ou sem cobertura e pelo tipo de piso que o usuário desejar.Já para o proprietário de uma quadra, é necessário fazer um pré cadastro diretamente no aplicativo, a equipe de atendimento valida o centro esportivo para finalizar o cadastro. É cobrada uma taxa de R$ 3,00 por reservas feita através do aplicativo.
+O aplicativo Já Marquei é uma aplicação para reservas de horários  em quadras de futebol. Onde é possível encontrar quadras de futebol próximas, filtrando elas por nome, data ou hora, com ou sem cobertura e pelo tipo de piso que o usuário desejar. Já para o proprietário de uma quadra, é necessário fazer um pré cadastro diretamente no aplicativo, a equipe de atendimento valida o centro esportivo para finalizar o cadastro. É cobrada uma taxa de R$ 3,00 por reservas feita através do aplicativo.
 
 ** Bola na rede agendamento
 
@@ -51,7 +51,8 @@ O aplicativo é uma aplicação para reservas de horários  em quadras de futebo
 
 ** SAQES
 
-O SAQES é uma plataforma de gerenciamento para centros esportivos, a plataforma disponibiliza para à usa sistemas de agendamento, agendamento online, financeiro, pagamentos, relatórios, é possível gerenciar as quadras e possui gráficos para realizar a comparação entre os balanços.
+O SAQES é uma plataforma de gerenciamento para centros esportivos, a plataforma disponibiliza para quem quiser usar um sistema de agendamento, agendamento online, financeiro, pagamentos, relatórios, também é possível gerenciar as quadras e 
+realizar comparativos entre os balanços por meio de gráficos.
 
 ### **Objetivo geral**
 
