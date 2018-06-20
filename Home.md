@@ -21,9 +21,37 @@ Ao verificar a necessidade de modernização no atendimento de uma quadra esport
 Nesta seção serão apresentadas as pesquisas realizadas e utilizadas como referências para o desenvolvimento do projeto.
 
 * Mercado
+
+A cidade de Pelotas tem população apaixonada pelo futebol essa paixão fez crescer o número de estabelecimentos esportivos que alugam quadras por hora, atendendo a uma demanda de um serviço que organize os horários e calendários de modo a facilitar a reserva e o convite de amigos e amigas para uma partida de futebol, foi pensado o aplicativo Hora Marcada para poder suprir está demanda.
+
 * Sistemas de informação
 * Android
+
+Atualmente a plataforma Android é líder absoluta no mercado de dispositivos móveis, presente em mais de um bilhão de dispositivos, principalmente em Smartphone e tablets, o Android também pode ser encontrado em muitos outros dispositivos, como automoveis, TV's, relogios etc.
+
 * Sistemas similares
+
+Foi feita uma pesquisa na loja de aplicativos da Google e na internet afim de encontrar aplicativos que tenham um propósito semelhante, não foram encontrados sistema com o mesmo funcionamento do aplicativo Hora Marcada, apenas software semelhantes como Peladeiros, Boleiros, Já Marquei, Bola na rede Agendamento, SAQES.
+
+** Peladeiros
+
+O aplicativo Peladeiros é um software de para organizar uma partida de futebol nele podemos organizar os times, monitorar o tempo da partida, ver estatísticas, cadastrar jogadores e convidar amigos via Email e SMS.
+
+** Boleiros
+
+O aplicativo Boleiros tem a funcionalidade de criar grupos para organizar as partidas, nele é possível criarmos partidas, cadastrar jogadores, convidar jogadores por Email e editar os atletas.
+
+** Já Marquei
+
+O aplicativo é uma aplicação para reservas de horários  em quadras de futebol. Onde é possível encontrar quadras de futebol próximas, filtrando elas por nome, data ou hora, com ou sem cobertura e pelo tipo de piso que o usuário desejar.Já para o proprietário de uma quadra, é necessário fazer um pré cadastro diretamente no aplicativo, a equipe de atendimento valida o centro esportivo para finalizar o cadastro. É cobrada uma taxa de R$ 3,00 por reservas feita através do aplicativo.
+
+** Bola na rede agendamento
+
+É uma plataforma web utilizado pelo centro esportivo Bola na rede, nele é possível realizar agendamento das quadras que o centro de esportes dispõem, o agendamento é feito após o cadastro no site.
+
+** SAQES
+
+O SAQES é uma plataforma de gerenciamento para centros esportivos, a plataforma disponibiliza para à usa sistemas de agendamento, agendamento online, financeiro, pagamentos, relatórios, é possível gerenciar as quadras e possui gráficos para realizar a comparação entre os balanços.
 
 ### **Objetivo geral**
 
