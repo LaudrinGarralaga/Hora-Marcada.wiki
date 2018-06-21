@@ -41,18 +41,9 @@ O aplicativo Peladeiros é um software de para organizar uma partida de futebol 
 
 O aplicativo Boleiros tem a funcionalidade de criar grupos para organizar as partidas, nele é possível criarmos partidas, cadastrar jogadores, convidar jogadores por Email e editar os atletas.
 
-** Já Marquei
-
-O aplicativo Já Marquei é uma aplicação para reservas de horários  em quadras de futebol. Onde é possível encontrar quadras de futebol próximas, filtrando elas por nome, data ou hora, com ou sem cobertura e pelo tipo de piso que o usuário desejar. Já para o proprietário de uma quadra, é necessário fazer um pré cadastro diretamente no aplicativo, a equipe de atendimento valida o centro esportivo para finalizar o cadastro. É cobrada uma taxa de R$ 3,00 por reservas feita através do aplicativo.
-
 ** Bola na rede agendamento
 
 É uma plataforma web utilizado pelo centro esportivo Bola na rede, nele é possível realizar agendamento das quadras que o centro de esportes dispõem, o agendamento é feito após o cadastro no site.
-
-** SAQES
-
-O SAQES é uma plataforma de gerenciamento para centros esportivos, a plataforma disponibiliza para quem quiser usar um sistema de agendamento, agendamento online, financeiro, pagamentos, relatórios, também é possível gerenciar as quadras e 
-realizar comparativos entre os balanços por meio de gráficos.
 
 ### **Objetivo geral**
 
@@ -119,20 +110,24 @@ A seguir, os requisitos não funcionais que foram definidos para o desenvolvimen
 ### **Diagrama de caso de uso** 
 A seguir, o diagrama representando as atividade de cada tipo de usuário dentro do sistema 
 
-<p align="center">
-Figura 1 - Diagrama de Casos de Uso
-</p> 
-
+O Diagrama de Casos de Uso (Figura 1), tem o objetivo de auxiliar a comunicação entre os analistas e o cliente, ele descreve um cenário que mostra as funcionalidades do sistema do ponto de vista do usuário. Já o cliente deve ver no diagrama de Casos de Uso as principais funcionalidades de seu sistema.
+ 
 ![diagrama de caso de uso](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/Banco%20ProjetoTCC.png)
 
+<p align="center">
+Figura 1 - Diagrama de Casos de Uso
+</p>
+
 ### **Diagrama ER** 
-A seguir, o diagrama representando a estrutura do banco de dados do sistema
+A seguir, o diagrama representando a estrutura do banco de dados do sistema 
+
+O Modelo Entidade Relacionamento ou Diagrama ER (Figura 2), é um modelo conceitual utilizado para descrever as entidades, mostrando suas características e o relacionam que existe entre elas.
+
+![Diagrama ER](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/Diagrama%20ER1.png)
 
 <p align="center">
 Figura 2 - Diagrama entidade-relacionamento
-</p>  
-
-![Diagrama ER](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/Diagrama%20ER1.png)
+</p> 
 
  ### **Cronograma** 
 A seguir, o cronograma mostrando o progresso do desenvolvimento.
@@ -144,12 +139,12 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento.
 |Desenvolver Diagrama de Caso de Uso           |      |      |**O** |      |      |      |      |      |      |      |
 |Projetar e Implementar Banco de Dados         |      |      |**O** |**O** |      |      |      |      |      |      |
 |Desenvolver Rotina de Cadastro no Sistema Web |      |      |      |**O** |**x**|      |      |      |      |      |
-|Desenvolver Rotina de Cadastro no Aplicativo  |      |      |      |      |      |**xx**|**xx**|      |      |      |
-|Desenvolver Relatório e Gráficos Gerenciais   |      |      |      |      |      |      |      |**xx**|**xx**|      |
-|Desenvolver Web Services do Sistema           |      |      |      |      |      |      |**xx**|**xx**|      |      |
-|Realizar Testes e Correções                   |      |      |      |      |      |      |      |      |**xx**|**xx**|
-|Hospedar Sistema                              |      |      |      |      |      |      |      |      |      |**xx**|
-|Escrever o Artigo                             |      |      |      |      |      |**xx**|**xx**|**xx**|**xx**|**xx**|
+|Desenvolver Rotina de Cadastro no Aplicativo  |      |      |      |      |      |**++**|**++**|      |      |      |
+|Desenvolver Relatório e Gráficos Gerenciais   |      |      |      |      |      |      |      |**++**|**++**|      |
+|Desenvolver Web Services do Sistema           |      |      |      |      |      |      |**++**|**++**|      |      |
+|Realizar Testes e Correções                   |      |      |      |      |      |      |      |      |**++**|**++**|
+|Hospedar Sistema                              |      |      |      |      |      |      |      |      |      |**++**|
+|Escrever o Artigo                             |      |      |      |      |      |**++**|**++**|**++**|**++**|**++**|
 
 
 |Legendas                  |       |
@@ -157,5 +152,5 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento.
 |  Em andamento            | **x** |
 |  Concluído               | **O** |
 |  Atrasado                | **<** |
-|  A ser Desenvolvido      | **xx** |
+|  A ser Desenvolvido      | **++** |
  
