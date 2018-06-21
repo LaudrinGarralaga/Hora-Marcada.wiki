@@ -29,21 +29,15 @@ A cidade de Pelotas tem população apaixonada pelo futebol essa paixão fez cre
 
 Atualmente a plataforma Android é líder absoluta no mercado de dispositivos móveis, presente em mais de um bilhão de dispositivos, principalmente em Smartphone e tablets, o Android também pode ser encontrado em muitos outros dispositivos, como automoveis, TV's, relogios etc.
 
-* Sistemas similares
+### **Sistemas similares**
 
 Foi feita uma pesquisa na loja de aplicativos da Google e na internet afim de encontrar aplicativos que tenham um propósito semelhante, ao termino da pesquisa não foram encontrados sistemas com as mesmas funcionalidades do aplicativo Hora Marcada, apenas software semelhantes como Peladeiros, Boleiros, Já Marquei, Bola na rede Agendamento, SAQES.
 
-** Peladeiros
+Peladeiros: O aplicativo Peladeiros é um software de para organizar uma partida de futebol nele podemos organizar os times, monitorar o tempo da partida, ver estatísticas, cadastrar jogadores e convidar amigos via Email e SMS.
 
-O aplicativo Peladeiros é um software de para organizar uma partida de futebol nele podemos organizar os times, monitorar o tempo da partida, ver estatísticas, cadastrar jogadores e convidar amigos via Email e SMS.
+Boleiros: O aplicativo Boleiros tem a funcionalidade de criar grupos para organizar as partidas, nele é possível criarmos partidas, cadastrar jogadores, convidar jogadores por Email e editar os atletas.
 
-** Boleiros
-
-O aplicativo Boleiros tem a funcionalidade de criar grupos para organizar as partidas, nele é possível criarmos partidas, cadastrar jogadores, convidar jogadores por Email e editar os atletas.
-
-** Bola na rede agendamento
-
-É uma plataforma web utilizado pelo centro esportivo Bola na rede, nele é possível realizar agendamento das quadras que o centro de esportes dispõem, o agendamento é feito após o cadastro no site.
+Bola na rede agendamento: É uma plataforma web utilizado pelo centro esportivo Bola na rede, nele é possível realizar agendamento das quadras que o centro de esportes dispõem, o agendamento é feito após o cadastro no site.
 
 ### **Objetivo geral**
 
