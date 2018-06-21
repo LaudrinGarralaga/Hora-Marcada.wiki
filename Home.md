@@ -31,7 +31,7 @@ Atualmente a plataforma Android é líder absoluta no mercado de dispositivos m�
 
 ### **Sistemas similares**
 
-Foi feita uma pesquisa na loja de aplicativos da Google e na internet afim de encontrar aplicativos que tenham um propósito semelhante, ao termino da pesquisa não foram encontrados sistemas com as mesmas funcionalidades do aplicativo Hora Marcada, apenas software semelhantes como Peladeiros, Boleiros, Já Marquei, Bola na rede Agendamento, SAQES.
+Foi feita uma pesquisa na loja de aplicativos da Google e na internet afim de encontrar aplicativos que tenham um propósito semelhante, ao termino da pesquisa não foram encontrados sistemas com as mesmas funcionalidades do aplicativo Hora Marcada, apenas software semelhantes como Peladeiros, Boleiros, Bola na rede Agendamento.
 
 Peladeiros: O aplicativo Peladeiros é um software de para organizar uma partida de futebol nele podemos organizar os times, monitorar o tempo da partida, ver estatísticas, cadastrar jogadores e convidar amigos via Email e SMS.
 
