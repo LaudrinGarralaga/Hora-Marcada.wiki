@@ -27,19 +27,27 @@ A cidade de Pelotas tem população apaixonada pelo futebol essa paixão fez cre
 * Sistemas de informação
 * Android
 
-Atualmente a plataforma Android é líder absoluta no mercado de dispositivos móveis, presente em mais de um bilhão de dispositivos, principalmente em Smartphone e tablets, o Android também pode ser encontrado em muitos outros dispositivos, como automoveis, TV's, relogios etc.
+Segundo [Glauber ,2015], atualmente a plataforma Android é líder absoluta no mercado de dispositivos móveis, presente em mais de um bilhão de dispositivos, principalmente em Smartphone e tablets, o Android também pode ser encontrado em muitos outros dispositivos, como automóveis, TV's, relógios etc.
 
 ### **Sistemas similares**
 
 Foi feita uma pesquisa na loja de aplicativos da Google e na internet afim de encontrar aplicativos que tenham um propósito semelhante, ao termino da pesquisa não foram encontrados sistemas com as mesmas funcionalidades do aplicativo Hora Marcada, apenas software semelhantes como Peladeiros, Boleiros, Bola na rede Agendamento.
 
-Peladeiros: O aplicativo Peladeiros é um software de para organizar uma partida de futebol nele podemos organizar os times, monitorar o tempo da partida, ver estatísticas, cadastrar jogadores e convidar amigos via Email e SMS.
+Peladeiros: O aplicativo Peladeiros [Peladeiros, 2018], é um software de para organizar uma partida de futebol nele podemos organizar os times, monitorar o tempo da partida, ver estatísticas, cadastrar jogadores e convidar amigos via Email e SMS.
 
-Boleiros: O aplicativo Boleiros tem a funcionalidade de criar grupos para organizar as partidas, nele é possível criarmos partidas, cadastrar jogadores, convidar jogadores por Email e editar os atletas.
+![tela jogos](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/foto.png)
 
-Bola na rede agendamento: É uma plataforma web utilizado pelo centro esportivo Bola na rede, nele é possível realizar agendamento das quadras que o centro de esportes dispõem, o agendamento é feito após o cadastro no site.
+<p align="center">Figura 1 - Tela de jogos Aplicativo Peladeiros Figura 2 - Tela de criação de jogos do aplicativo Peladeiros</p> 
+
+Boleiros: O aplicativo Boleiros [Boleiros, 2018], tem a funcionalidade de criar grupos para organizar as partidas, nele é possível criarmos partidas, cadastrar jogadores, convidar jogadores por Email e editar os atletas.
+
+![tela jogos](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/foto2.png)
+<p align="center">Figura 3 - Tela de login Aplicativo Boleiros Figura 4 - Tela de jogos do aplicativo Boleiros</p> 
+
+Bola na rede agendamento: O Bola na rede agendamentos [Bola na Rede, 2018], é uma plataforma web utilizado pelo centro esportivo Bola na rede, nele é possível realizar agendamento das quadras que o centro de esportes dispõem, o agendamento é feito após o cadastro no site.
 
 ![tela bola na rede](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/bola_na_rede.png)
+<p align="center">Figura 5 - Tela de disponibilidade do site Bola na rede</p> 
 
 ### **Objetivo geral**
 
