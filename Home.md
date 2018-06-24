@@ -24,7 +24,14 @@ Nesta seção serão apresentadas as pesquisas realizadas e utilizadas como refe
 
 A cidade de Pelotas tem população apaixonada pelo futebol essa paixão fez crescer o número de estabelecimentos esportivos que alugam quadras por hora, atendendo a uma demanda de um serviço que organize os horários e calendários de modo a facilitar a reserva e o convite de amigos e amigas para uma partida de futebol, foi pensado o aplicativo Hora Marcada para poder suprir está demanda.
 
-* Sistemas de informação
+* Sistemas de informação gerencial
+
+Segundo (Martinez, 2018), sistemas de Informação Gerencial (SIG) são sistemas ou processos que fornecem as informações necessárias para gerenciar com eficácia as organizações. Um SIG gera produtos de informação que apóiam muitas necessidades de tomada de decisão administrativa e são o resultado da interação colaborativa entre pessoas, tecnologias e procedimentos, que ajudam uma organização a atingir as suas metas.
+
+Um SIG pode incluir software que auxilia na tomada de decisão, recursos de dados, tais como bancos de dados, o hardware de um sistema de recursos, sistemas de apoio à decisão, sistemas especialistas, sistemas de informação executiva, gestão de pessoas, gestão de projetos e todos os processos informatizados que permitem que a empresa funcione eficientemente. É um sistema que disponibiliza a informação certa, para a pessoa certa, no lugar certo, na hora certa, da forma correta e com o custo certo.
+
+Os SIGs possuem uma multiplicidade de produtos de informação, que são apresentadas através de relatórios, que ajudam os gerentes com o fornecimento de dados e informações para a tomada de decisões. Os relatórios oferecidos por esses sistemas são:
+
 * Android
 
 Segundo (Glauber, 2015), atualmente a plataforma Android é líder absoluta no mercado de dispositivos móveis, presente em mais de um bilhão de dispositivos, principalmente em _Smartphone_ e _tablets_, o Android também pode ser encontrado em muitos outros dispositivos, como automóveis, TV's, relógios etc.
@@ -184,5 +191,7 @@ Glauber, Nelson. Dominando o Android: Do básico ao avançado/ Nelson Glauber.- 
 O que é o PHP? (2018). Disponível em: <http://php.net/manual/pt_BR/intro-whatis.php.Acesso> em: 22/06/2018.
 
 Peladeiros (2018). Disponível em: https://play.google.com/store/apps/details?id=br.com.peladeirospro. Acesso em: 20/06/2018.
+
+Sistema de Informação Gerencial (2018). Disponível em: https://www.infoescola.com/administracao_/sistema-de-informacao-gerencial/. Acesso em: 24/06/2018
 
 Stauffer, Matt. Desenvolvendo com Laravel/ Matt Stauffer; tradução Aldair Sojé Coelho Correa da Silva.-São Paulo: Novatec, 2017.
