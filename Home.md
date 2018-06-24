@@ -53,7 +53,7 @@ Foi feita uma pesquisa na loja de aplicativos da Google afim de encontrar aplica
 
 A seguir, são apresentadas as ferramentas utilizada no projeto.
 
-- PHP: Segundo (PHP, 2018]), o PHP é uma linguagem de _script open source_ de uso geral, muito utilizada, e especialmente adequada para o desenvolvimento _web_ e que pode ser embutida dentro do HTML.
+- PHP: Segundo (PHP, 2018), o PHP é uma linguagem de _script open source_ de uso geral, muito utilizada, e especialmente adequada para o desenvolvimento _web_ e que pode ser embutida dentro do HTML.
 
 - Laravel: Segundo (Stauffer, 2017), o Laravel é um _framework_ PHP poderoso e flexível. Ele tem uma comunidade próspera e um amplo ecossistema de ferramenta e, como resultado, está crescendo em apelo e alcance.
 
