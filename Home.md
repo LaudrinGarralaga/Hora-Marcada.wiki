@@ -27,39 +27,39 @@ A cidade de Pelotas tem população apaixonada pelo futebol essa paixão fez cre
 * Sistemas de informação
 * Android
 
-Segundo [Glauber , 2015], atualmente a plataforma _Android_ é líder absoluta no mercado de dispositivos móveis, presente em mais de um bilhão de dispositivos, principalmente em Smartphone e tablets, o Android também pode ser encontrado em muitos outros dispositivos, como automóveis, TV's, relógios etc.
+Segundo (Glauber, 2015), atualmente a plataforma Android é líder absoluta no mercado de dispositivos móveis, presente em mais de um bilhão de dispositivos, principalmente em _Smartphone_ e _tablets_, o Android também pode ser encontrado em muitos outros dispositivos, como automóveis, TV's, relógios etc.
 
 ### **Sistemas similares**
 
-Foi feita uma pesquisa na loja de aplicativos da _Google_ afim de encontrar aplicativos que tenham um propósito semelhante, ao termino da pesquisa não foram encontrados sistemas com as mesmas funcionalidades do aplicativo Hora Marcada, apenas _software_ semelhantes como Peladeiros, Boleiros, Bola na rede Agendamento.
+Foi feita uma pesquisa na loja de aplicativos da Google afim de encontrar aplicativos que tenham um propósito semelhante, ao término da pesquisa não foram encontrados sistemas com as mesmas funcionalidades do aplicativo Hora Marcada, apenas _software_ semelhantes tais como o Peladeiros, Boleiros e Bola na rede agendamento.
 
-- Peladeiros: O aplicativo [Peladeiros, 2018], Figura 1 e 2, é um _software_ de para organizar uma partida de futebol nele podemos organizar os times, monitorar o tempo da partida, ver estatísticas, cadastrar jogadores e convidar amigos via Email e SMS.
+- Peladeiros: O aplicativo (Peladeiros, 2018), Figura 1.a e Figura 1.b, é um _software_ de para organizar uma partida de futebol nele podemos organizar os times, monitorar o tempo da partida, ver estatísticas, cadastrar jogadores e convidar amigos via _Email_ e SMS.
 
 ![tela jogos](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/foto.png)
 
-<p align="center">Figura 1 - Tela de jogos Aplicativo Peladeiros Figura 2 - Tela de criação de jogos do aplicativo Peladeiros</p> 
+<p align="center">Figura 1.a - Tela de jogos aplicativo Peladeiros Figura 1.b - Tela de criação de jogos do aplicativo Peladeiros</p> 
 
-- Boleiros: O aplicativo [Boleiros, 2018], Figura 3 e 4, tem a funcionalidade de criar grupos para organizar as partidas, nele é possível criarmos partidas, cadastrar jogadores, convidar jogadores por Email e editar os atletas.
+- Boleiros: O aplicativo (Boleiros, 2018), Figura 2.a e 2.b, tem a funcionalidade de criar grupos para organizar as partidas, nele é possível criarmos partidas, cadastrar jogadores, convidar jogadores por Email e editar os atletas.
 
 ![tela jogos](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/foto2.png)
-<p align="center">Figura 3 - Tela de login Aplicativo Boleiros Figura 4 - Tela de jogos do aplicativo Boleiros</p> 
+<p align="center">Figura 2.a - Tela de login aplicativo Boleiros Figura 2.b - Tela de jogos do aplicativo Boleiros</p> 
 
-- Bola na rede agendamento: O Bola na rede agendamentos [Bola na Rede, 2018], Figura 5, é uma plataforma _web_ utilizado pelo centro esportivo Bola na rede, nele é possível realizar agendamento das quadras que o centro de esportes dispõem, o agendamento é feito após o cadastro no site.
+- Bola na rede agendamento: O Bola na rede agendamentos (Bola na Rede, 2018), Figura 3, é uma plataforma _web_ utilizado pelo centro esportivo Bola na rede, nele é possível realizar agendamento das quadras que o centro de esportes dispõem, o agendamento é feito após o cadastro no site.
 
 ![tela bola na rede](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/bola_na_rede.png)
-<p align="center">Figura 5 - Tela de disponibilidade do site Bola na rede</p> 
+<p align="center">Figura 3 - Tela de disponibilidade do site Bola na rede</p> 
 
 ### **Tecnologias utilizadas**
 
 A seguir, são apresentadas as ferramentas utilizada no projeto.
 
-- PHP: O [PHP, 2018] é uma linguagem de _script open source_ de uso geral, muito utilizada, e especialmente adequada para o desenvolvimento _web_ e que pode ser embutida dentro do HTML.
+- PHP: Segundo (PHP, 2018]), o PHP é uma linguagem de _script open source_ de uso geral, muito utilizada, e especialmente adequada para o desenvolvimento _web_ e que pode ser embutida dentro do HTML.
 
-- Laravel: O [Laravel, 2018] é um _Framework_ PHP utilizado para o desenvolvimento _web_, que utiliza a arquitetura MVC e tem como principal característica ajudar a desenvolver aplicações seguras e performáticas de forma rápida, com código limpo e simples, já que ele incentiva o uso de boas práticas de programação e utiliza o padrão PSR-2 como guia para estilo de escrita do código.
+- Laravel: Segundo (Stauffer, 2017), o Laravel é um _framework_ PHP poderoso e flexível. Ele tem uma comunidade próspera e um amplo ecossistema de ferramenta e, como resultado, está crescendo em apelo e alcance.
 
-- Java/Android: Segundo [Barros, 2015] Android é o sistema operacional móvel do _Google_. Presente em múltiplos aparelhos, é a plataforma _mobile_ mais popular do mundo. É conhecido por ser baseado no núcleo do _Linux_, ter um código aberto e uma série de possibilidades de personalização.
+- Java/Android: Segundo (Barros, 2015) Android é o sistema operacional móvel do Google. Presente em múltiplos aparelhos, é a plataforma _mobile_ mais popular do mundo. É conhecido por ser baseado no núcleo do Linux, ter um código aberto e uma série de possibilidades de personalização.
 
-- MySQL: O [MySQL, 2018] é o banco de dados de código aberto mais conhecido no mundo. Com comprovado desempenho, confiabilidade e facilidade de uso, o _MySQL_ tornou-se a principal opção de banco de dados para aplicativos baseados na _Web_, usado por propriedades da _Web_ de alto perfil, incluindo _Facebook, Twitter, YouTube_ e todos os cinco _sites_ principais. Além disso, é uma opção extremamente popular como banco de dados integrado, distribuído por milhares de ISVs e OEMs.
+- MySQL: Segundo (Oracle, 2018), o MySQL é o banco de dados de código aberto mais conhecido no mundo. Com comprovado desempenho, confiabilidade e facilidade de uso, o MySQL tornou-se a principal opção de banco de dados para aplicativos baseados na _web_, usado por propriedades da _web_ de alto perfil, incluindo Facebook, Twitter, YouTube e todos os cinco _sites_ principais. Além disso, é uma opção extremamente popular como banco de dados integrado, distribuído por milhares de ISVs e OEMs.
 
 ### **Objetivo geral**
 
@@ -125,23 +125,23 @@ A seguir, os requisitos não funcionais que foram definidos para o desenvolvimen
 ### **Diagrama de caso de uso** 
 A seguir, o diagrama representando as atividade de cada tipo de usuário dentro do sistema 
 
-O Diagrama de Casos de Uso (Figura 1), tem o objetivo de auxiliar a comunicação entre os analistas e o cliente, ele descreve um cenário que mostra as funcionalidades do sistema do ponto de vista do usuário. Já o cliente deve ver no diagrama de Casos de Uso as principais funcionalidades de seu sistema.
+O Diagrama de Casos de Uso (Figura 4), tem o objetivo de auxiliar a comunicação entre os analistas e o cliente, ele descreve um cenário que mostra as funcionalidades do sistema do ponto de vista do usuário. Já o cliente deve ver no diagrama de Casos de Uso as principais funcionalidades de seu sistema.
  
 ![diagrama de caso de uso](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/Banco%20ProjetoTCC.png)
 
 <p align="center">
-Figura 1 - Diagrama de Casos de Uso
+Figura 4 - Diagrama de Casos de Uso
 </p>
 
 ### **Diagrama ER** 
 A seguir, o diagrama representando a estrutura do banco de dados do sistema 
 
-O Modelo Entidade Relacionamento ou Diagrama ER (Figura 2), é um modelo conceitual utilizado para descrever as entidades, mostrando suas características e o relacionam que existe entre elas.
+O Modelo Entidade Relacionamento ou Diagrama ER (Figura 5), é um modelo conceitual utilizado para descrever as entidades, mostrando suas características e o relacionam que existe entre elas.
 
 ![Diagrama ER](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/Diagrama%20ER1.png)
 
 <p align="center">
-Figura 2 - Diagrama entidade-relacionamento
+Figura 5 - Diagrama entidade-relacionamento
 </p> 
 
  ### **Cronograma** 
@@ -153,10 +153,10 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento.
 |Realizar o Levantamento de Requisitos         |**O** |**O** |      |      |      |      |      |      |      |      |
 |Desenvolver Diagrama de Caso de Uso           |      |      |**O** |      |      |      |      |      |      |      |
 |Projetar e Implementar Banco de Dados         |      |      |**O** |**O** |      |      |      |      |      |      |
-|Desenvolver Rotina de Cadastro no Sistema Web |      |      |      |**O** |**x**|      |      |      |      |      |
+|Desenvolver Rotina de Cadastro no Sistema Web |      |      |      |**O** |**x** |      |      |      |      |      |
 |Desenvolver Rotina de Cadastro no Aplicativo  |      |      |      |      |      |**++**|**++**|      |      |      |
 |Desenvolver Relatório e Gráficos Gerenciais   |      |      |      |      |      |      |      |**++**|**++**|      |
-|Desenvolver _Web Services_ do Sistema           |      |      |      |      |      |      |**++**|**++**|      |      |
+|Desenvolver _Web Services_ do Sistema         |      |      |      |      |      |      |**++**|**++**|      |      |
 |Realizar Testes e Correções                   |      |      |      |      |      |      |      |      |**++**|**++**|
 |Hospedar Sistema                              |      |      |      |      |      |      |      |      |      |**++**|
 |Escrever o Artigo                             |      |      |      |      |      |**++**|**++**|**++**|**++**|**++**|
@@ -170,19 +170,19 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento.
 |  A ser Desenvolvido      | **++**|
 
 ### **Referências**
- 
-Glauber, N. (2015). Dominando o Android: Do básico ao avançado. Novatec Editora.
 
-Peladeiros (2018). Disponível em: https://play.google.com/store/apps/details?id=br.com.peladeirospro. Acesso em: 20/06/2018.
-
-Boleiros (2018). Disponível em: https://play.google.com/store/apps/details?id=br.com.boleiros. Acesso em: 20/06/2018.
+Alto Desempenho, Confiável e Fácil de Usar (2018). Disponível em: <https://www.oracle.com/br/mysql/index.html>. Acesso em: 22/06/2018.
 
 Bola na rede agendamento (2018). Disponível em: http://www.ginasiobolanarede.com.br/site/content/agendamento. Acesso em: 20/06/2018.
 
-Conheça o Android, o sistema operacional móvel do Google (2015). Disponível em: http://www.techtudo.com.br/tudo-sobre/android.html. Acesso em: 22/06/2018.
+Boleiros (2018). Disponível em: https://play.google.com/store/apps/details?id=br.com.boleiros. Acesso em: 20/06/2018.
 
-Alto Desempenho, Confiável e Fácil de Usar (2018). Disponível em: https://www.oracle.com/br/mysql/index.html. Acesso em: 22/06/2018.
+Conheça o Android, o sistema operacional móvel do Google (2015). Disponível em: <http://www.techtudo.com.br/tudo-sobre/android.html>. Acesso em: 22/06/2018.
 
-O que é o PHP? (2018). Disponível em: http://php.net/manual/pt_BR/intro-whatis.php.Acesso em: 22/06/2018.
+Glauber, Nelson. Dominando o Android: Do básico ao avançado/ Nelson Glauber.- São Paulo: Novatec, 2015.
 
-Laravel Tutorial (2018). Disponível em: https://www.devmedia.com.br/laravel-tutorial/33173. Acesso em: 22/06/2018.
+O que é o PHP? (2018). Disponível em: <http://php.net/manual/pt_BR/intro-whatis.php.Acesso> em: 22/06/2018.
+
+Peladeiros (2018). Disponível em: https://play.google.com/store/apps/details?id=br.com.peladeirospro. Acesso em: 20/06/2018.
+
+Stauffer, Matt. Desenvolvendo com Laravel/ Matt Stauffer; tradução Aldair Sojé Coelho Correa da Silva.-São Paulo: Novatec, 2017.
