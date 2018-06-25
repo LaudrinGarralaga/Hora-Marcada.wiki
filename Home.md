@@ -22,15 +22,11 @@ Nesta seção serão apresentadas as pesquisas realizadas e utilizadas como refe
 
 * Mercado
 
-A cidade de Pelotas tem população apaixonada pelo futebol essa paixão fez crescer o número de estabelecimentos esportivos que alugam quadras por hora, atendendo a uma demanda de um serviço que organize os horários e calendários de modo a facilitar a reserva e o convite de amigos e amigas para uma partida de futebol, foi pensado o aplicativo Hora Marcada para poder suprir está demanda.
+O Brasil é uma nação apaixonada pelo futebol, segundo dados do (IBOPE, 2013), 77% dos brasileiras tem o futebol como sua maior paixão na área esportiva. O Brasil segundo (IBGE, 2016), conta com um total de 3.496 quadras esportivas, estes dados mostram o grande mercado esportivo e as inúmeras possibilidades que o aplicativo Hora Marcada tem para crescer caso tenha um bom aceitamento inicial. 
 
 * Sistemas de informação gerencial
 
-Segundo (Martinez, 2018), sistemas de Informação Gerencial (SIG) são sistemas ou processos que fornecem as informações necessárias para gerenciar com eficácia as organizações. Um SIG gera produtos de informação que apóiam muitas necessidades de tomada de decisão administrativa e são o resultado da interação colaborativa entre pessoas, tecnologias e procedimentos, que ajudam uma organização a atingir as suas metas.
-
-Um SIG pode incluir software que auxilia na tomada de decisão, recursos de dados, tais como bancos de dados, o hardware de um sistema de recursos, sistemas de apoio à decisão, sistemas especialistas, sistemas de informação executiva, gestão de pessoas, gestão de projetos e todos os processos informatizados que permitem que a empresa funcione eficientemente. É um sistema que disponibiliza a informação certa, para a pessoa certa, no lugar certo, na hora certa, da forma correta e com o custo certo.
-
-Os SIGs possuem uma multiplicidade de produtos de informação, que são apresentadas através de relatórios, que ajudam os gerentes com o fornecimento de dados e informações para a tomada de decisões. Os relatórios oferecidos por esses sistemas são:
+Segundo (Martinez, 2018), sistemas de Informação Gerencial (SIG) são sistemas ou processos que fornecem as informações necessárias para gerenciar com eficácia as organizações. Um SIG gera dados que ajudam na tomada de decisões administrativas, fazendo com que organizações consigam atingir suas metas. Um sistema de informação gerencial pode incluir diversos _software_ que iram auxiliar uma organização na hora de decidir quais passos iram ser tomados, podemos citar como exemplo sistemas de auxilo um _software_ de exibirá relatórios programados contendo dados de vendas diários, semanais ou demonstrativos financeiros mensais.
 
 * Android
 
@@ -186,9 +182,13 @@ Boleiros (2018). Disponível em: https://play.google.com/store/apps/details?id=b
 
 Conheça o Android, o sistema operacional móvel do Google (2015). Disponível em: <http://www.techtudo.com.br/tudo-sobre/android.html>. Acesso em: 22/06/2018.
 
+Donwload (2018). Disponível em: https://www.ibge.gov.br/estatisticas-novoportal/downloads-estatisticas.html. Acesso em: 25/06/2018.
+
+Futebol é a maior paixão dos brasileiros (2013). Disponível em: http://www.ibopeinteligencia.com/noticias-e-pesquisas/futebol-e-a-maior-paixao-dos-brasileiros/. Acesso em: 25/06/2018.
+
 Glauber, Nelson. Dominando o Android: Do básico ao avançado/ Nelson Glauber.- São Paulo: Novatec, 2015.
 
-O que é o PHP? (2018). Disponível em: <http://php.net/manual/pt_BR/intro-whatis.php.Acesso> em: 22/06/2018.
+O que é o PHP? (2018). Disponível em: <http://php.net/manual/pt_BR/intro-whatis.php>. Acesso em: 22/06/2018.
 
 Peladeiros (2018). Disponível em: https://play.google.com/store/apps/details?id=br.com.peladeirospro. Acesso em: 20/06/2018.
 
