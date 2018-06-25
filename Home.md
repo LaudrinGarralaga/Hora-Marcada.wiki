@@ -52,6 +52,19 @@ Foi feita uma pesquisa na loja de aplicativos da Google afim de encontrar aplica
 ![tela bola na rede](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/bola_na_rede.png)
 <p align="center">Figura 3 - Tela de disponibilidade do site Bola na rede</p> 
 
+### **Comparativo**
+
+A Tabela 1 representa um comparativo realizado entre os sistemas em relação  as  principais funcionalidades disponíveis  entre as aplicações, como criação de grupos de jogo, buscar locais disponíveis, agendamento _online_, convidar amigo e um sistema para o local administrar suas quadras e horários disponíveis.
+
+|  Sistemas  | Plataforma | Cr. de grupos | Buscar locais | Agendamento |Convidar amigo| Admin |
+|:----------:|:----------:|:-------------:|:-------------:|:-----------:|:------------:|:-----:|
+|Hora Marcada|Android/Web |     Não       |      Não      |      Sim    |      Sim     |  Sim  |
+|Peladeiros  |Android/web |     Sim       |      Não      |      Não    |      Sim     |  Não  |      
+|Boleiros    |Android/web |     Sim       |      Não      |      Não    |      Sim     |  Não  | 
+|Bola na rede|Web         |     Não       |      Não      |      Sim    |      Não     |  Não  | 
+<p align="center">Tabela 1. Comparativo entre sistemas</p> 
+
+
 ### **Tecnologias utilizadas**
 
 A seguir, são apresentadas as ferramentas utilizada no projeto.
