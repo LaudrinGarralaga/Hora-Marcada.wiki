@@ -61,7 +61,7 @@ A Tabela 1 representa um comparativo realizado entre os sistemas em relação  a
 |Hora Marcada|Android/Web |     Não       |      Não      |      Sim    |      Sim     |  Sim  |
 |Peladeiros  |Android/web |     Sim       |      Não      |      Não    |      Sim     |  Não  |      
 |Boleiros    |Android/web |     Sim       |      Não      |      Não    |      Sim     |  Não  | 
-|Bola na rede|Web         |     Não       |      Não      |      Sim    |      Não     |  Não  | 
+|Bola na rede|Web         |     Não       |      Não      |      Sim    |      Não     |  Sim  | 
 <p align="center">Tabela 1. Comparativo entre sistemas</p> 
 
 
