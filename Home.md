@@ -187,12 +187,6 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento.
 
 ### **Referências**
 
-Glauber, Nelson. Dominando o Android: Do básico ao avançado/ Nelson Glauber.- São Paulo: Novatec, 2015.
-
-Stauffer, Matt. Desenvolvendo com Laravel/ Matt Stauffer; tradução Aldair Sojé Coelho Correa da Silva.-São Paulo: Novatec, 2017.
-
-### **Links úteis**
-
 Alto Desempenho, Confiável e Fácil de Usar (2018). Disponível em: <https://www.oracle.com/br/mysql/index.html>. Acesso em: 22/06/2018.
 
 Bola na rede agendamento (2018). Disponível em: http://www.ginasiobolanarede.com.br/site/content/agendamento. Acesso em: 20/06/2018.
@@ -203,6 +197,8 @@ Conheça o Android, o sistema operacional móvel do Google (2015). Disponível e
 
 Donwload (2018). Disponível em: https://www.ibge.gov.br/estatisticas-novoportal/downloads-estatisticas.html. Acesso em: 25/06/2018.
 
+Glauber, Nelson. Dominando o Android: Do básico ao avançado/ Nelson Glauber.- São Paulo: Novatec, 2015.
+
 Futebol é a maior paixão dos brasileiros (2013). Disponível em: http://www.ibopeinteligencia.com/noticias-e-pesquisas/futebol-e-a-maior-paixao-dos-brasileiros/. Acesso em: 25/06/2018.
 
 O que é o PHP? (2018). Disponível em: <http://php.net/manual/pt_BR/intro-whatis.php>. Acesso em: 22/06/2018.
@@ -210,3 +206,5 @@ O que é o PHP? (2018). Disponível em: <http://php.net/manual/pt_BR/intro-whati
 Peladeiros (2018). Disponível em: https://play.google.com/store/apps/details?id=br.com.peladeirospro. Acesso em: 20/06/2018.
 
 Sistema de Informação Gerencial (2018). Disponível em: https://www.infoescola.com/administracao_/sistema-de-informacao-gerencial/. Acesso em: 24/06/2018
+
+Stauffer, Matt. Desenvolvendo com Laravel/ Matt Stauffer; tradução Aldair Sojé Coelho Correa da Silva.-São Paulo: Novatec, 2017.
