@@ -38,13 +38,13 @@ Foi feita uma pesquisa na loja de aplicativos da Google afim de encontrar aplica
 
 - Peladeiros: O aplicativo (Peladeiros, 2018), Figura 1.a e Figura 1.b, é um _software_ de para organizar uma partida de futebol nele podemos organizar os times, monitorar o tempo da partida, ver estatísticas, cadastrar jogadores e convidar amigos via _Email_ e SMS.
 
-![tela jogos](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/foto.png)
+![tela jogos](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/foto.png)
 
 <p align="center">Figura 1.a - Tela de jogos aplicativo Peladeiros Figura 1.b - Tela de criação de jogos do aplicativo Peladeiros</p> 
 
 - Boleiros: O aplicativo (Boleiros, 2018), Figura 2.a e 2.b, tem a funcionalidade de criar grupos para organizar as partidas, nele é possível criarmos partidas, cadastrar jogadores, convidar jogadores por Email e editar os atletas.
 
-![tela jogos](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/foto2.png)
+![tela jogos](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/foto2.png)
 <p align="center">Figura 2.a - Tela de login aplicativo Boleiros Figura 2.b - Tela de jogos do aplicativo Boleiros</p> 
 
 - Bola na rede agendamento: O Bola na rede agendamentos (Bola na Rede, 2018), Figura 3, é uma plataforma _web_ utilizado pelo centro esportivo Bola na rede, nele é possível realizar agendamento das quadras que o centro de esportes dispõem, o agendamento é feito após o cadastro no site.
