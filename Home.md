@@ -143,7 +143,7 @@ A seguir, o diagrama representando as atividade de cada tipo de usuário dentro 
 
 O Diagrama de Casos de Uso (Figura 4), tem o objetivo de auxiliar a comunicação entre os analistas e o cliente, ele descreve um cenário que mostra as funcionalidades do sistema do ponto de vista do usuário. Já o cliente deve ver no diagrama de Casos de Uso as principais funcionalidades de seu sistema.
  
-![diagrama de caso de uso](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/Banco%20ProjetoTCC.png)
+![diagrama de caso de uso](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Diagrama%20Caso%20de%20Uso.png)
 
 <p align="center">
 Figura 4 - Diagrama de Casos de Uso
@@ -154,7 +154,7 @@ A seguir, o diagrama representando a estrutura do banco de dados do sistema
 
 O Modelo Entidade Relacionamento ou Diagrama ER (Figura 5), é um modelo conceitual utilizado para descrever as entidades, mostrando suas características e o relacionam que existe entre elas.
 
-![Diagrama ER](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/Diagrama%20ER1.png)
+![Diagrama ER](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/banco%20E-R.png)
 
 <p align="center">
 Figura 5 - Diagrama entidade-relacionamento
