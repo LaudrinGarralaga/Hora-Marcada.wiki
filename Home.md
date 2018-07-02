@@ -49,7 +49,7 @@ Foi feita uma pesquisa na loja de aplicativos da Google afim de encontrar aplica
 
 - Bola na rede agendamento: O Bola na rede agendamentos (Bola na Rede, 2018), Figura 3, é uma plataforma _web_ utilizado pelo centro esportivo Bola na rede, nele é possível realizar agendamento das quadras que o centro de esportes dispõem, o agendamento é feito após o cadastro no site.
 
-![tela bola na rede](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Wiki/bola_na_rede.png)
+![tela bola na rede](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Captura%20de%20Tela%20(11).png)
 <p align="center">Figura 3 - Tela de disponibilidade do site Bola na rede</p> 
 
 ### **Comparativo**
