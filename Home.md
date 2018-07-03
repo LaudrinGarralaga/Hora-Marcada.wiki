@@ -12,9 +12,15 @@
 
 - laudrin.garralaga@outlook.com
 
+### **Introdução**
+
+Os espaços destinados a prática de esportes, na grande maioria utiliza o telefone para a reserva de horários, nos dias atuais esse método torna-se pouco ágil, visto que: é necessário que seja feito o contato direto entre duas pessoas, atendente e cliente, sendo que em muitos casos o atendente não tem de forma clara e ampla os horários disponíveis, além disso, também podemos citar o fator econômico já que o o cliente precisa realizar uma ligação, esta ligação gera custo ao mesmo. 
+
+Este método utilizado por uma grande parcela dos espaços esportivos, torna-se também ultrapassado devido as inúmeras tecnologias existentes que podem ser utilizadas para facilitar tanto a vida dos clientes quanto a vida dos proprietários destes espaços, oferecendo aos mesmo uma maior agilidade e controle sobre suas reservas. Pensando em atender a uma quadra de esportes que ainda utiliza os métodos já citados, decidiu-se desenvolver o Hora Marcada que irá suprir a demanda e oferecerá novas opções para o cliente ter um maior controle sobre seus horários. 
+
 ### **Motivação/Justificativa**
 
-Ao verificar a necessidade de modernização no atendimento de uma quadra esportiva, visto que a mesma ainda utiliza uma agenda para a organização de suas reservas, e visando oferecer um outro método para que seus usuários possam realizar o agendamento de um horário, decidiu-se desenvolver este aplicativo.
+Ao verificar a necessidade de modernização no atendimento de uma quadra esportiva, visto que a mesma ainda utiliza e telefone para contato com seus clientes e uma agenda para a organização de suas reservas, e visando oferecer um outro método para que seus usuários possam realizar o agendamento de um horário, decidiu-se desenvolver este aplicativo.
 
 ### **Referencial teórico**
 
