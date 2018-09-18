@@ -20,7 +20,7 @@ Este método utilizado por uma grande parcela dos espaços esportivos, torna-se 
 
 ### **Motivação/Justificativa**
 
-Ao verificar a necessidade de modernização no atendimento de uma quadra esportiva, visto que a mesma ainda utiliza e telefone para contato com seus clientes e uma agenda para a organização de suas reservas, e visando oferecer um outro método para que seus usuários possam realizar o agendamento de um horário, decidiu-se desenvolver este aplicativo.
+Ao verificar a necessidade de modernização e pensando em agilizar o atendimento de uma quadra esportiva, visto que a mesma ainda utiliza métodos pouco ágeis de atendimento e registro de suas reservas, como o telefone para contato com seus clientes e uma agenda para a organização de suas reservas, pensou-se em desenvolver um aplicativo e um sistema, visando oferecer um outro método para que seus usuários possam realizar o agendamento de um horário de forma prática e sem custos financeiros.
 
 ### **Referencial teórico**
 
