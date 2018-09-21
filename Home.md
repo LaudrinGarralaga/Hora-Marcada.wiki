@@ -131,7 +131,7 @@ A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do
 
 * [RF 13] Sistema de bonificação para o cliente.
 
-* [RF 13] Cadastro de quadras.
+* [RF 14] Cadastro de quadras.
 
 ### **Requisitos não funcionais**
 A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema. 
