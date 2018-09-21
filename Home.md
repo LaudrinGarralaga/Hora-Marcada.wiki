@@ -131,6 +131,8 @@ A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do
 
 * [RF 13] Sistema de bonificação para o cliente.
 
+* [RF 13] Cadastro de quadras.
+
 ### **Requisitos não funcionais**
 A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema. 
 
@@ -160,7 +162,7 @@ A seguir, o diagrama representando a estrutura do banco de dados do sistema
 
 O Modelo Entidade Relacionamento ou Diagrama ER (Figura 5), é um modelo conceitual utilizado para descrever as entidades, mostrando suas características e o relacionam que existe entre elas.
 
-![Diagrama ER](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/banco%20E-R.png)
+![Diagrama ER]https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/diagramaER.png)
 
 <p align="center">
 Figura 5 - Diagrama entidade-relacionamento
