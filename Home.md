@@ -177,13 +177,13 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento.
 |Realizar o Levantamento de Requisitos         |**O** |**O** |      |      |      |      |      |      |      |      |
 |Desenvolver Diagrama de Caso de Uso           |      |      |**O** |      |      |      |      |      |      |      |
 |Projetar e Implementar Banco de Dados         |      |      |**O** |**O** |      |      |      |      |      |      |
-|Desenvolver Rotina de Cadastro no Sistema Web |      |      |      |**O** |**x** |      |      |      |      |      |
-|Desenvolver Rotina de Cadastro no Aplicativo  |      |      |      |      |      |**++**|**++**|      |      |      |
+|Desenvolver Rotina de Cadastro no Sistema Web |      |      |      |**O** |**O** |      |      |      |      |      |
+|Desenvolver Rotina de Cadastro no Aplicativo  |      |      |      |      |      |**O** |**X** |      |      |      |
 |Desenvolver Relatório e Gráficos Gerenciais   |      |      |      |      |      |      |      |**++**|**++**|      |
-|Desenvolver _Web Services_ do Sistema         |      |      |      |      |      |      |**++**|**++**|      |      |
+|Desenvolver _Web Services_ do Sistema         |      |      |      |      |      |      |**X** |**++**|      |      |
 |Realizar Testes e Correções                   |      |      |      |      |      |      |      |      |**++**|**++**|
 |Hospedar Sistema                              |      |      |      |      |      |      |      |      |      |**++**|
-|Escrever o Artigo                             |      |      |      |      |      |**++**|**++**|**++**|**++**|**++**|
+|Escrever o Artigo                             |      |      |      |      |      |**O** |**X** |**++**|**++**|**++**|
 
 
 |Legendas                  |       |
