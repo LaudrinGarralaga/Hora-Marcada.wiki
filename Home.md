@@ -44,30 +44,24 @@ Foi feita uma pesquisa na loja de aplicativos da Google afim de encontrar aplica
 
 - Peladeiros: O aplicativo (Peladeiros, 2018), Figura 1.a e Figura 1.b, é um _software_ de para organizar uma partida de futebol nele podemos organizar os times, monitorar o tempo da partida, ver estatísticas, cadastrar jogadores e convidar amigos via _Email_ e SMS.
 
-![tela jogos](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/foto.png)
+![tela jogos](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/public/imagens/foto.png)
 
 <p align="center">Figura 1.a - Tela de jogos aplicativo Peladeiros Figura 1.b - Tela de criação de jogos do aplicativo Peladeiros</p> 
 
-- Boleiros: O aplicativo (Boleiros, 2018), Figura 2.a e 2.b, tem a funcionalidade de criar grupos para organizar as partidas, nele é possível criarmos partidas, cadastrar jogadores, convidar jogadores por Email e editar os atletas.
-
-![tela jogos](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/foto2.png)
-<p align="center">Figura 2.a - Tela de login aplicativo Boleiros Figura 2.b - Tela de jogos do aplicativo Boleiros</p> 
-
 - Bola na rede agendamento: O Bola na rede agendamentos (Bola na Rede, 2018), Figura 3, é uma plataforma _web_ utilizado pelo centro esportivo Bola na rede, nele é possível realizar agendamento das quadras que o centro de esportes dispõem, o agendamento é feito após o cadastro no site.
 
-![tela bola na rede](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/Captura%20de%20Tela%20(11).png)
+![tela bola na rede](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/public/imagens/Captura%20de%20Tela%20(11).png)
 <p align="center">Figura 3 - Tela de disponibilidade do site Bola na rede</p> 
 
 ### **Comparativo**
 
 A Tabela 1 representa um comparativo realizado entre os sistemas em relação  as  principais funcionalidades disponíveis  entre as aplicações, como criação de grupos de jogo, buscar locais disponíveis, agendamento _online_, convidar amigo e um sistema para o local administrar suas quadras e horários disponíveis.
 
-|  Sistemas  | Plataforma | Criação grupos | Buscar locais | Agendamento |Convidar amigo| Admin |
-|:----------:|:----------:|:--------------:|:-------------:|:-----------:|:------------:|:-----:|
-|Hora Marcada|Android/Web |     Não        |      Não      |      Sim    |      Sim     |  Sim  |
-|Peladeiros  |Android/web |     Sim        |      Não      |      Não    |      Sim     |  Não  |      
-|Boleiros    |Android/web |     Sim        |      Não      |      Não    |      Sim     |  Não  | 
-|Bola na rede|Web         |     Não        |      Não      |      Sim    |      Não     |  Sim  | 
+|  Sistemas  | Plataforma | Agendamento |Convidar amigo| Admin |
+|:----------:|:----------:|:-----------:|:------------:|:-----:|
+|Hora Marcada|Android/Web |     Sim     |      Sim     |  Sim  |
+|Peladeiros  |    web     |     Não     |      Sim     |  Não  |      
+|Bola na rede|    Web     |     Sim     |      Não     |  Sim  | 
 <p align="center">Tabela 1. Comparativo entre sistemas</p> 
 
 
@@ -151,7 +145,7 @@ A seguir, o diagrama representando as atividade de cada tipo de usuário dentro 
 
 O Diagrama de Casos de Uso (Figura 4), tem o objetivo de auxiliar a comunicação entre os analistas e o cliente, ele descreve um cenário que mostra as funcionalidades do sistema do ponto de vista do usuário. Já o cliente deve ver no diagrama de Casos de Uso as principais funcionalidades de seu sistema.
  
-![diagrama de caso de uso](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/UseCase%20Diagram0.png)
+![diagrama de caso de uso](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/public/imagens/UseCase%20Diagram0.png)
 
 <p align="center">
 Figura 4 - Diagrama de Casos de Uso
@@ -162,7 +156,7 @@ A seguir, o diagrama representando a estrutura do banco de dados do sistema
 
 O Modelo Entidade Relacionamento ou Diagrama ER (Figura 5), é um modelo conceitual utilizado para descrever as entidades, mostrando suas características e o relacionam que existe entre elas.
 
-![Diagrama ER](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/diagramaER.png)
+![Diagrama ER](https://github.com/LaudrinGarralaga/Hora-Marcada/blob/master/public/imagens/Diagrama%20E-R.png)
 
 <p align="center">
 Figura 5 - Diagrama entidade-relacionamento
@@ -178,12 +172,12 @@ A seguir, o cronograma mostrando o progresso do desenvolvimento.
 |Desenvolver Diagrama de Caso de Uso           |      |      |**O** |      |      |      |      |      |      |      |
 |Projetar e Implementar Banco de Dados         |      |      |**O** |**O** |      |      |      |      |      |      |
 |Desenvolver Rotina de Cadastro no Sistema Web |      |      |      |**O** |**O** |      |      |      |      |      |
-|Desenvolver Rotina de Cadastro no Aplicativo  |      |      |      |      |      |**O** |**X** |      |      |      |
-|Desenvolver Relatório e Gráficos Gerenciais   |      |      |      |      |      |      |      |**++**|**++**|      |
-|Desenvolver _Web Services_ do Sistema         |      |      |      |      |      |      |**X** |**++**|      |      |
+|Desenvolver Rotina de Cadastro no Aplicativo  |      |      |      |      |      |**O** |**O** |      |      |      |
+|Desenvolver Relatório e Gráficos Gerenciais   |      |      |      |      |      |      |      | **X**|**++**|      |
+|Desenvolver _Web Services_ do Sistema         |      |      |      |      |      |      |**O** | **X**|      |      |
 |Realizar Testes e Correções                   |      |      |      |      |      |      |      |      |**++**|**++**|
 |Hospedar Sistema                              |      |      |      |      |      |      |      |      |      |**++**|
-|Escrever o Artigo                             |      |      |      |      |      |**O** |**X** |**++**|**++**|**++**|
+|Escrever o Artigo                             |      |      |      |      |      |**O** |**O** | **X**|**++**|**++**|
 
 
 |Legendas                  |       |
