@@ -99,33 +99,35 @@ A seguir são descritos os objetivos específicos do projeto:
 ### **Requisitos funcionais**
 A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do sistema.
 
-* [RF 01] Locar um horário na quadra.
+* **[RF 01] Locar um horário na quadra.**
 
-* [RF 02] Alterar um horário.
+* **[RF 02] Alterar um horário.**
 
-* [RF 03] Cancelar um horário.
+* **[RF 03] Cancelar um horário.**
 
 * [RF 04] Convidar amigos.
 
 * [RF 05] Receber _feedback_ do convite.
 
-* [RF 06] Listar horários reservados.
+* **[RF 06] Listar horários reservados.**
 
-* [RF 07] Pesquisar por horários reservados.
+* **[RF 07] Pesquisar por horários reservados.**
 
-* [RF 08] Selecionar opções de locação (Ex: quadra + bola, quadra + colete, quadra + churrasqueira e etc...).
+* **[RF 08] Selecionar opções de locação (Ex: quadra + bola, quadra + colete, quadra + churrasqueira e etc...).**
 
-* [RF 09] Cadastrar opcionais.
+* **[RF 09] Cadastrar opcionais.**
 
-* [RF 10] Cadastrar horários.
+* **[RF 10] Cadastrar horários.**
 
-* [RF 11] Locar um horário permanente na quadra.
+* **[RF 11] Locar um horário permanente na quadra.**
 
 * [RF 12] _Login_ por redes sociais.
 
 * [RF 13] Sistema de bonificação para o cliente.
 
-* [RF 14] Cadastro de quadras.
+* **[RF 14] Cadastro de quadras.**
+
+* **[RF 15] Cadastro de local**
 
 ### **Requisitos não funcionais**
 A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema. 
